@@ -1,0 +1,31 @@
+{
+  "theme": "melhores equipamentos de café & cafeteiras premium",
+  "categories": [
+    {
+      "value": "melhores-equipamentos-de-caf-cafeteiras-premium",
+      "label": "Melhores equipamentos de café & cafeteiras premium"
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Melhores equipamentos de café & cafeteiras premium"
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-melhores-equipamentos-de-caf-cafeteiras-premium-1.jpg",
+      "label": "Melhores equipamentos de café & cafeteiras premium Premium"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-caf-cafeteiras-premium-2.jpg",
+      "label": "Melhores equipamentos de café & cafeteiras premium Custo-Benefício"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-caf-cafeteiras-premium-3.jpg",
+      "label": "Melhores Melhores equipamentos de café & cafeteiras premium"
+    }
+  ]
+}
